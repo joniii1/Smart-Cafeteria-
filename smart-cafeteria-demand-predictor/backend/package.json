@@ -1,0 +1,26 @@
+{
+  "name": "smart-cafeteria-demand-predictor-backend",
+  "version": "1.0.0",
+  "description": "Express + MySQL API for cafeteria demand forecasting, analytics, and POS sales.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "setup-db": "node src/scripts/setupDatabase.js",
+    "seed": "node src/scripts/seedData.js",
+    "aggregate": "node src/scripts/aggregateDailyDemand.js",
+    "predict": "node src/scripts/generatePredictions.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
